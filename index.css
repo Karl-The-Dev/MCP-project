@@ -1,0 +1,296 @@
+
+
+/*NavBar Start*/
+#navBar {
+    
+    margin-top: 10px;
+    padding: 10px;
+}
+
+#navBar a {
+    font-weight: bold;
+}
+
+
+.nav-link:hover {
+    transform: scale(1.1);
+
+}
+
+#navBar img {
+    height: 40px; 
+    width: auto;
+
+}
+
+#navBar p {
+    font-size: 0.875rem;
+}
+
+/*NavBar End*/
+
+/* Title Start */
+
+#titleBar {
+    font-weight: 700 !important;
+    background-image: url(https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwallpapercave.com%2Fwp%2Fwp10573735.jpg&f=1&nofb=1&ipt=4c91787606999169f148bd5a7ca7583639cd1f5f0961847e54e65898f3b3d1d4);
+    leading-trim: NONE;
+    line-height: 84px;
+    letter-spacing: 0px;
+    text-align: center;
+    vertical-align: middle;
+    color: white;
+    padding: 100px;
+    position: relative;
+    border-radius: 20px;
+    margin-bottom: -50px; /* Negative margin to pull bookingTab up */
+    z-index: 1;
+    line-height: 1.6;
+}
+
+#titleBar p {
+    font-weight: 400 !important;
+}
+/* Title End */
+
+/* Hero Section wrapper */
+#heroSection {
+    margin-bottom: 80px; /* Creates space for footer */
+}
+
+
+/* Booking Tab Start */
+
+#bookingTab {
+    border: 2px solid grey;
+    border-radius: 20px;
+    width: 80%;
+    background-color: white;
+    position: relative;
+    z-index: 2;
+    margin: 0 auto; /* Center horizontally */
+    margin-top: -80px; /* Overlap with titleBar */
+    padding: 20px;
+    box-shadow: 5px 5px 5px grey;
+}
+
+#bookingTabButton {
+    margin: 20px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid grey;
+
+}
+
+button {
+    box-shadow: 5px 5px 5px grey;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+input {
+    box-shadow: 5px 5px 5px grey;
+}
+
+input#cityOrAirport {
+    background-image: url(https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.l1iiA_E350xda_Nq1V1L4QAAAA%3Fpid%3DApi&f=1&ipt=17b9433d99e1d0c80e7703de7955125c5bccf378c7d7f244179f6fe4acb4b8bc&ipo=images);
+    background-size:contain;
+    background-repeat: no-repeat;
+    text-indent: 40px;
+    /* Extra Styling */
+    padding: 5px 3px;
+    transition:0.3s;
+}
+
+input#cityOrAirport:focus {
+    background-image:none;
+    text-indent:0px
+}
+
+#roundTrip {
+    border-radius: 5px;
+    background: black;
+    color: white;
+    padding: 5px 15px;
+    font-weight: 600 !important;
+    margin: 0 10px;
+}
+
+#OneWay {
+    border-radius: 5px;
+    background: white;
+    color: black;
+    padding: 5px 15px;
+    font-weight: 600 !important;
+}
+
+#cityOrAirport {
+    border-radius: 5px;
+    background: lightgray;
+    color: black;
+    padding: 5px 20px;
+    font-weight: 400 !important;    
+}
+
+#departureReturnPassenger {
+    border-radius: 5px;
+    background: lightgray;
+    color: black;
+    padding: 5px 20px;
+    font-weight: 400 !important;
+}
+
+#SearchFlihts {
+    border-radius: 5px;
+    background: black;
+    color: white;
+    padding: 12px 30px; /* Increased padding */
+    font-weight: 600 !important;
+    margin: 20px 0; /* Added margin */
+    font-size: 1.1rem; /* Optional: larger font */
+}
+
+#bookingFromToImage {
+    object-fit: contain;
+    width: 40px;
+    height: 40px;
+    margin-bottom: 15px;
+    opacity: 0.7;
+}
+
+/* Improve the bookingFromTo layout: */
+#bookingFromTo {
+    margin: 20px 0;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+#bookingFromTo .row {
+    align-items: flex-end;
+}
+
+#bookingTab p {
+    font-weight: 600 !important;
+}
+
+#cityOrAirport, 
+#departureReturnPassenger {
+    border-radius: 8px;
+    background: #f8f9fa;
+    color: black;
+    padding: 12px 15px;
+    font-weight: 400 !important;
+    border: 1px solid #dee2e6;
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+/* Labels styling */
+#bookingTab p {
+    font-weight: 600 !important;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+/* Tab buttons styling */
+#bookingTabButton {
+    margin: 0 0 20px 0;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+#roundTrip,
+#OneWay {
+    border-radius: 8px;
+    padding: 10px 25px;
+    font-weight: 600 !important;
+    margin-right: 10px;
+    border: 1px solid #ddd;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#roundTrip {
+    background: black;
+    color: white;
+}
+
+#OneWay {
+    background: white;
+    color: black;
+}
+
+/* Search button */
+#SearchFlihts {
+    border-radius: 8px;
+    background: black;
+    color: white;
+    padding: 14px 40px;
+    font-weight: 600 !important;
+    font-size: 1.1rem;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+#SearchFlihts:hover {
+    background: #333;
+}
+/* Booking Tab End */
+
+/*Footer Start*/
+
+footer {
+    color: lightgrey;
+    background: #202A44;
+    padding: 40px 0;
+    margin-top: 40px;
+}
+
+footer h1 {
+    font-size: 18px;
+    font-weight: 600 !important;
+    margin-bottom: 15px;
+    color: white;
+}
+
+footer p {
+    font-size: 14px;
+    line-height: 1.6; /* Better readability */
+    margin-bottom: 8px;
+    
+}
+
+footer a {
+    text-decoration: none !important;
+    color: white;
+
+}
+
+footer p:hover {
+    transform: scale(1.1);
+}
+
+/* Ensure columns stack properly */
+footer .row > div {
+    margin-bottom: 20px;
+}
+
+#footer-bottom {
+    border: 2px solid white;
+    height: 80px;
+    background: #202A44;
+    color: white;
+
+}
+
+footer h5 {
+    font-size: 14px;
+    line-height: 1.6; /* Better readability */
+    margin-bottom: 8px;
+}
+
+/*Footer End*/
